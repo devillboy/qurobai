@@ -22,6 +22,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           id?: string
           setting_key: string
@@ -49,6 +50,7 @@ export type Database = {
           title: string
           type: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -90,6 +92,7 @@ export type Database = {
           trial_expires_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           allowed_models?: string[]
           created_at?: string | null
@@ -138,6 +141,7 @@ export type Database = {
           status_code: number | null
           tokens_used: number | null
         }
+        ComputedFields: never
         Insert: {
           api_key_id?: string | null
           created_at?: string | null
@@ -178,6 +182,7 @@ export type Database = {
           prompt: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string | null
@@ -212,6 +217,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -252,6 +258,7 @@ export type Database = {
           max_uses: number | null
           valid_until: string | null
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -285,6 +292,7 @@ export type Database = {
           payment_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           attempt_type: string
           created_at?: string | null
@@ -323,6 +331,7 @@ export type Database = {
           location: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           alert_sent?: boolean | null
           created_at?: string | null
@@ -357,6 +366,7 @@ export type Database = {
           is_enabled: boolean
           message: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           enabled_at?: string | null
@@ -386,6 +396,7 @@ export type Database = {
           id: string
           role: string
         }
+        ComputedFields: never
         Insert: {
           attachments?: Json | null
           content: string
@@ -422,6 +433,7 @@ export type Database = {
           type: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -457,6 +469,7 @@ export type Database = {
           user_id: string
           utr_number: string | null
         }
+        ComputedFields: never
         Insert: {
           admin_notes?: string | null
           amount_paid: number
@@ -505,6 +518,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -536,6 +550,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           color?: string | null
           created_at?: string | null
@@ -567,6 +582,7 @@ export type Database = {
           p256dh: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           auth: string
           created_at?: string | null
@@ -600,6 +616,7 @@ export type Database = {
           user_id: string
           uses_count: number | null
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           created_at?: string | null
@@ -640,6 +657,7 @@ export type Database = {
           name: string
           price_inr: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           duration_days?: number
@@ -673,6 +691,7 @@ export type Database = {
           user_id: string
           warning_count: number | null
         }
+        ComputedFields: never
         Insert: {
           ban_level?: number | null
           ban_reason?: string | null
@@ -708,6 +727,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -733,6 +753,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -759,6 +780,7 @@ export type Database = {
           session_token: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           device_info?: string | null
           id?: string
@@ -805,6 +827,7 @@ export type Database = {
           user_id: string
           voice_output_enabled: boolean | null
         }
+        ComputedFields: never
         Insert: {
           base_tone?: string | null
           brain_memory_enabled?: boolean
@@ -860,6 +883,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           expires_at: string
@@ -895,7 +919,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      generate_qurob_id: { Args: never; Returns: string }
+      generate_qurob_id: { Args: Record<PropertyKey, never>; Returns: string }
       get_user_model: { Args: { user_id: string }; Returns: string }
       has_role: {
         Args: {
